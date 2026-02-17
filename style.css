@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: blueviolet;
+}
+.zoneaffichage{
+    border: solid black 1px;
+    padding: 10px  45px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: white;
+
+}
+.chrono{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.option{
+    padding-top: 25px;
+}
+.option button{
+    padding: 8px 30px;
+    background-color: aqua;
+    color: orangered;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px; 
+    cursor: pointer;
+}
+.chrono{
+    border: solid blue 1px;
+    padding: 50px  100px;
+    border-radius: 15px;
+    background-color: blue;
+}
